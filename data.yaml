@@ -1,0 +1,7 @@
+names:
+- Face
+nc: 1
+train: "C:\\Users\\Admin\\OneDrive\\M\xE1y t\xEDnh\\ALL Project\\hsu--AI\\FACE v1\\\
+  dataset\\images\\train"
+val: "C:\\Users\\Admin\\OneDrive\\M\xE1y t\xEDnh\\ALL Project\\hsu--AI\\FACE v1\\\
+  dataset\\images\\val"
